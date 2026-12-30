@@ -1,0 +1,28 @@
+{
+  "schema": 1, "minutes": 45, "free_mib": 1700, "reserve_mib": 500,
+  "sites": [
+    {
+      "id": 1,
+      "php": {"panel": "8.3", "http": "redirect", "https": "8.4.1"},
+      "copy": {"recorded": true, "listed": true, "integrity": null, "restore": null},
+      "health": {"before": true, "after": false},
+      "pending": {"core": 1, "plugins": 3, "themes": null},
+      "duration_min": 25, "size_mib": 800,
+      "history": {"minutes": [8, 10, 11, 25], "mib": [750, 780, 790, 800]}
+    },
+    {
+      "id": 2,
+      "php": {"panel": "8.4", "http": "8.4.2", "https": "8.4.2"},
+      "copy": {"recorded": true, "listed": true, "integrity": true, "restore": true},
+      "health": {"before": true, "after": true},
+      "pending": {"core": 0, "plugins": 1, "themes": 1},
+      "duration_min": 30, "size_mib": 550,
+      "history": {"minutes": [], "mib": []}
+    }
+  ],
+  "events": [
+    {"id": 10, "site": 1, "type": "upgrade"},
+    {"id": 10, "site": 1, "type": "upgrade"},
+    {"id": 11, "site": 2, "type": "restore"}
+  ]
+}
